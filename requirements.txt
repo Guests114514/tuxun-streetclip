@@ -1,0 +1,11 @@
+# Python 3.11. Install the CPU build of PyTorch first:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.2
+transformers>=4.40
+pillow>=10
+# allow_private_network=... needs a recent Starlette; keep FastAPI current.
+fastapi>=0.165
+uvicorn[standard]>=0.29
+
+# Only needed by scripts/build_countries.py
+babel>=2.16

@@ -1,0 +1,2447 @@
+{
+  "source": "GeoNames cities15000 + countryInfo; Chinese names from Babel",
+  "generated": "2026-12-05",
+  "coordinate": "largest city by population",
+  "countries": [
+    {
+      "iso3": "AFG",
+      "name_en": "Afghanistan",
+      "iso2": "AF",
+      "name_zh": "阿富汗",
+      "city_en": "Kabul",
+      "lat": 34.52813,
+      "lng": 69.17233,
+      "population": 4434550
+    },
+    {
+      "iso3": "ALA",
+      "name_en": "Aland Islands",
+      "iso2": "AX",
+      "name_zh": "奥兰群岛",
+      "city_en": "Mariehamn",
+      "lat": 60.09726,
+      "lng": 19.93481,
+      "population": 10682
+    },
+    {
+      "iso3": "ALB",
+      "name_en": "Albania",
+      "iso2": "AL",
+      "name_zh": "阿尔巴尼亚",
+      "city_en": "Tirana",
+      "lat": 41.32744,
+      "lng": 19.81866,
+      "population": 418495
+    },
+    {
+      "iso3": "DZA",
+      "name_en": "Algeria",
+      "iso2": "DZ",
+      "name_zh": "阿尔及利亚",
+      "city_en": "Algiers",
+      "lat": 36.73225,
+      "lng": 3.08746,
+      "population": 2364230
+    },
+    {
+      "iso3": "ASM",
+      "name_en": "American Samoa",
+      "iso2": "AS",
+      "name_zh": "美属萨摩亚",
+      "city_en": "Pago Pago",
+      "lat": -14.27806,
+      "lng": -170.7025,
+      "population": 11500
+    },
+    {
+      "iso3": "AND",
+      "name_en": "Andorra",
+      "iso2": "AD",
+      "name_zh": "安道尔",
+      "city_en": "Andorra la Vella",
+      "lat": 42.50779,
+      "lng": 1.52109,
+      "population": 20430
+    },
+    {
+      "iso3": "AGO",
+      "name_en": "Angola",
+      "iso2": "AO",
+      "name_zh": "安哥拉",
+      "city_en": "Luanda",
+      "lat": -8.83682,
+      "lng": 13.23432,
+      "population": 2776168
+    },
+    {
+      "iso3": "AIA",
+      "name_en": "Anguilla",
+      "iso2": "AI",
+      "name_zh": "安圭拉",
+      "city_en": "The Valley",
+      "lat": 18.21704,
+      "lng": -63.05783,
+      "population": 2035
+    },
+    {
+      "iso3": "ATG",
+      "name_en": "Antigua and Barbuda",
+      "iso2": "AG",
+      "name_zh": "安提瓜和巴布达",
+      "city_en": "Saint John’s",
+      "lat": 17.12096,
+      "lng": -61.84329,
+      "population": 51737
+    },
+    {
+      "iso3": "ARG",
+      "name_en": "Argentina",
+      "iso2": "AR",
+      "name_zh": "阿根廷",
+      "city_en": "Buenos Aires",
+      "lat": -34.61315,
+      "lng": -58.37723,
+      "population": 2891082
+    },
+    {
+      "iso3": "ARM",
+      "name_en": "Armenia",
+      "iso2": "AM",
+      "name_zh": "亚美尼亚",
+      "city_en": "Yerevan",
+      "lat": 40.17765,
+      "lng": 44.5126,
+      "population": 1144700
+    },
+    {
+      "iso3": "ABW",
+      "name_en": "Aruba",
+      "iso2": "AW",
+      "name_zh": "阿鲁巴",
+      "city_en": "Oranjestad",
+      "lat": 12.52398,
+      "lng": -70.02703,
+      "population": 29998
+    },
+    {
+      "iso3": "AUS",
+      "name_en": "Australia",
+      "iso2": "AU",
+      "name_zh": "澳大利亚",
+      "city_en": "Sydney",
+      "lat": -33.86785,
+      "lng": 151.20732,
+      "population": 5638830
+    },
+    {
+      "iso3": "AUT",
+      "name_en": "Austria",
+      "iso2": "AT",
+      "name_zh": "奥地利",
+      "city_en": "Vienna",
+      "lat": 48.20849,
+      "lng": 16.37208,
+      "population": 1691468
+    },
+    {
+      "iso3": "AZE",
+      "name_en": "Azerbaijan",
+      "iso2": "AZ",
+      "name_zh": "阿塞拜疆",
+      "city_en": "Baku",
+      "lat": 40.37767,
+      "lng": 49.89201,
+      "population": 2351300
+    },
+    {
+      "iso3": "BHS",
+      "name_en": "Bahamas",
+      "iso2": "BS",
+      "name_zh": "巴哈马",
+      "city_en": "Nassau",
+      "lat": 25.05823,
+      "lng": -77.34306,
+      "population": 227940
+    },
+    {
+      "iso3": "BHR",
+      "name_en": "Bahrain",
+      "iso2": "BH",
+      "name_zh": "巴林",
+      "city_en": "Al Muharraq",
+      "lat": 26.25722,
+      "lng": 50.61194,
+      "population": 176583
+    },
+    {
+      "iso3": "BGD",
+      "name_en": "Bangladesh",
+      "iso2": "BD",
+      "name_zh": "孟加拉国",
+      "city_en": "Dhaka",
+      "lat": 23.7104,
+      "lng": 90.40744,
+      "population": 10356500
+    },
+    {
+      "iso3": "BRB",
+      "name_en": "Barbados",
+      "iso2": "BB",
+      "name_zh": "巴巴多斯",
+      "city_en": "Bridgetown",
+      "lat": 13.10732,
+      "lng": -59.62021,
+      "population": 98511
+    },
+    {
+      "iso3": "BLR",
+      "name_en": "Belarus",
+      "iso2": "BY",
+      "name_zh": "白俄罗斯",
+      "city_en": "Minsk",
+      "lat": 53.90019,
+      "lng": 27.56653,
+      "population": 1742124
+    },
+    {
+      "iso3": "BEL",
+      "name_en": "Belgium",
+      "iso2": "BE",
+      "name_zh": "比利时",
+      "city_en": "Brussels",
+      "lat": 50.85045,
+      "lng": 4.34878,
+      "population": 1019022
+    },
+    {
+      "iso3": "BLZ",
+      "name_en": "Belize",
+      "iso2": "BZ",
+      "name_zh": "伯利兹",
+      "city_en": "Belize City",
+      "lat": 17.49952,
+      "lng": -88.19756,
+      "population": 65222
+    },
+    {
+      "iso3": "BEN",
+      "name_en": "Benin",
+      "iso2": "BJ",
+      "name_zh": "贝宁",
+      "city_en": "Cotonou",
+      "lat": 6.36536,
+      "lng": 2.41833,
+      "population": 679012
+    },
+    {
+      "iso3": "BMU",
+      "name_en": "Bermuda",
+      "iso2": "BM",
+      "name_zh": "百慕大",
+      "city_en": "Hamilton",
+      "lat": 32.2949,
+      "lng": -64.78303,
+      "population": 902
+    },
+    {
+      "iso3": "BTN",
+      "name_en": "Bhutan",
+      "iso2": "BT",
+      "name_zh": "不丹",
+      "city_en": "Thimphu",
+      "lat": 27.46609,
+      "lng": 89.64191,
+      "population": 98676
+    },
+    {
+      "iso3": "BOL",
+      "name_en": "Bolivia",
+      "iso2": "BO",
+      "name_zh": "玻利维亚",
+      "city_en": "La Paz",
+      "lat": -16.5,
+      "lng": -68.15,
+      "population": 2004652
+    },
+    {
+      "iso3": "BES",
+      "name_en": "Bonaire, Saint Eustatius and Saba ",
+      "iso2": "BQ",
+      "name_zh": "荷属加勒比区",
+      "city_en": "Kralendijk",
+      "lat": 12.15,
+      "lng": -68.26667,
+      "population": 10620
+    },
+    {
+      "iso3": "BIH",
+      "name_en": "Bosnia and Herzegovina",
+      "iso2": "BA",
+      "name_zh": "波斯尼亚和黑塞哥维那",
+      "city_en": "Sarajevo",
+      "lat": 43.84864,
+      "lng": 18.35644,
+      "population": 696731
+    },
+    {
+      "iso3": "BWA",
+      "name_en": "Botswana",
+      "iso2": "BW",
+      "name_zh": "博茨瓦纳",
+      "city_en": "Gaborone",
+      "lat": -24.65451,
+      "lng": 25.90859,
+      "population": 246325
+    },
+    {
+      "iso3": "BRA",
+      "name_en": "Brazil",
+      "iso2": "BR",
+      "name_zh": "巴西",
+      "city_en": "São Paulo",
+      "lat": -23.5475,
+      "lng": -46.63611,
+      "population": 12400232
+    },
+    {
+      "iso3": "VGB",
+      "name_en": "British Virgin Islands",
+      "iso2": "VG",
+      "name_zh": "英属维尔京群岛",
+      "city_en": "Road Town",
+      "lat": 18.42693,
+      "lng": -64.62079,
+      "population": 8449
+    },
+    {
+      "iso3": "BRN",
+      "name_en": "Brunei",
+      "iso2": "BN",
+      "name_zh": "文莱",
+      "city_en": "Bandar Seri Begawan",
+      "lat": 4.89035,
+      "lng": 114.94006,
+      "population": 64409
+    },
+    {
+      "iso3": "BGR",
+      "name_en": "Bulgaria",
+      "iso2": "BG",
+      "name_zh": "保加利亚",
+      "city_en": "Sofia",
+      "lat": 42.69751,
+      "lng": 23.32415,
+      "population": 1152556
+    },
+    {
+      "iso3": "BFA",
+      "name_en": "Burkina Faso",
+      "iso2": "BF",
+      "name_zh": "布基纳法索",
+      "city_en": "Ouagadougou",
+      "lat": 12.36566,
+      "lng": -1.53388,
+      "population": 2415266
+    },
+    {
+      "iso3": "BDI",
+      "name_en": "Burundi",
+      "iso2": "BI",
+      "name_zh": "布隆迪",
+      "city_en": "Bujumbura",
+      "lat": -3.38193,
+      "lng": 29.36142,
+      "population": 769317
+    },
+    {
+      "iso3": "CPV",
+      "name_en": "Cabo Verde",
+      "iso2": "CV",
+      "name_zh": "佛得角",
+      "city_en": "Praia",
+      "lat": 14.93152,
+      "lng": -23.51254,
+      "population": 137868
+    },
+    {
+      "iso3": "KHM",
+      "name_en": "Cambodia",
+      "iso2": "KH",
+      "name_zh": "柬埔寨",
+      "city_en": "Phnom Penh",
+      "lat": 11.56245,
+      "lng": 104.91601,
+      "population": 1573544
+    },
+    {
+      "iso3": "CMR",
+      "name_en": "Cameroon",
+      "iso2": "CM",
+      "name_zh": "喀麦隆",
+      "city_en": "Douala",
+      "lat": 4.04827,
+      "lng": 9.70428,
+      "population": 1338082
+    },
+    {
+      "iso3": "CAN",
+      "name_en": "Canada",
+      "iso2": "CA",
+      "name_zh": "加拿大",
+      "city_en": "Toronto",
+      "lat": 43.65333,
+      "lng": -79.38389,
+      "population": 2794356
+    },
+    {
+      "iso3": "CYM",
+      "name_en": "Cayman Islands",
+      "iso2": "KY",
+      "name_zh": "开曼群岛",
+      "city_en": "George Town",
+      "lat": 19.2866,
+      "lng": -81.37436,
+      "population": 29370
+    },
+    {
+      "iso3": "CAF",
+      "name_en": "Central African Republic",
+      "iso2": "CF",
+      "name_zh": "中非共和国",
+      "city_en": "Bangui",
+      "lat": 4.36122,
+      "lng": 18.55496,
+      "population": 812407
+    },
+    {
+      "iso3": "TCD",
+      "name_en": "Chad",
+      "iso2": "TD",
+      "name_zh": "乍得",
+      "city_en": "N'Djamena",
+      "lat": 12.10672,
+      "lng": 15.0444,
+      "population": 1359526
+    },
+    {
+      "iso3": "CHL",
+      "name_en": "Chile",
+      "iso2": "CL",
+      "name_zh": "智利",
+      "city_en": "Santiago",
+      "lat": -33.45694,
+      "lng": -70.64827,
+      "population": 4837295
+    },
+    {
+      "iso3": "CHN",
+      "name_en": "China",
+      "iso2": "CN",
+      "name_zh": "中国",
+      "city_en": "Shanghai",
+      "lat": 31.22222,
+      "lng": 121.45806,
+      "population": 24874500
+    },
+    {
+      "iso3": "CXR",
+      "name_en": "Christmas Island",
+      "iso2": "CX",
+      "name_zh": "圣诞岛",
+      "city_en": "Flying Fish Cove",
+      "lat": -10.42172,
+      "lng": 105.67912,
+      "population": 1355
+    },
+    {
+      "iso3": "CCK",
+      "name_en": "Cocos Islands",
+      "iso2": "CC",
+      "name_zh": "科科斯（基林）群岛",
+      "city_en": "West Island",
+      "lat": -12.15681,
+      "lng": 96.82251,
+      "population": 120
+    },
+    {
+      "iso3": "COL",
+      "name_en": "Colombia",
+      "iso2": "CO",
+      "name_zh": "哥伦比亚",
+      "city_en": "Bogotá",
+      "lat": 4.60971,
+      "lng": -74.08175,
+      "population": 7674366
+    },
+    {
+      "iso3": "COM",
+      "name_en": "Comoros",
+      "iso2": "KM",
+      "name_zh": "科摩罗",
+      "city_en": "Moroni",
+      "lat": -11.70216,
+      "lng": 43.25506,
+      "population": 74749
+    },
+    {
+      "iso3": "COK",
+      "name_en": "Cook Islands",
+      "iso2": "CK",
+      "name_zh": "库克群岛",
+      "city_en": "Avarua",
+      "lat": -21.2075,
+      "lng": -159.77546,
+      "population": 13373
+    },
+    {
+      "iso3": "CRI",
+      "name_en": "Costa Rica",
+      "iso2": "CR",
+      "name_zh": "哥斯达黎加",
+      "city_en": "San José",
+      "lat": 9.93388,
+      "lng": -84.08489,
+      "population": 335007
+    },
+    {
+      "iso3": "HRV",
+      "name_en": "Croatia",
+      "iso2": "HR",
+      "name_zh": "克罗地亚",
+      "city_en": "Zagreb",
+      "lat": 45.81444,
+      "lng": 15.97798,
+      "population": 663592
+    },
+    {
+      "iso3": "CUB",
+      "name_en": "Cuba",
+      "iso2": "CU",
+      "name_zh": "古巴",
+      "city_en": "Havana",
+      "lat": 23.13302,
+      "lng": -82.38304,
+      "population": 2163824
+    },
+    {
+      "iso3": "CUW",
+      "name_en": "Curacao",
+      "iso2": "CW",
+      "name_zh": "库拉索",
+      "city_en": "Willemstad",
+      "lat": 12.12246,
+      "lng": -68.88641,
+      "population": 125000
+    },
+    {
+      "iso3": "CYP",
+      "name_en": "Cyprus",
+      "iso2": "CY",
+      "name_zh": "塞浦路斯",
+      "city_en": "Nicosia",
+      "lat": 35.17284,
+      "lng": 33.35397,
+      "population": 200452
+    },
+    {
+      "iso3": "CZE",
+      "name_en": "Czechia",
+      "iso2": "CZ",
+      "name_zh": "捷克",
+      "city_en": "Prague",
+      "lat": 50.08804,
+      "lng": 14.42076,
+      "population": 1165581
+    },
+    {
+      "iso3": "COD",
+      "name_en": "Democratic Republic of the Congo",
+      "iso2": "CD",
+      "name_zh": "刚果（金）",
+      "city_en": "Kinshasa",
+      "lat": -4.32758,
+      "lng": 15.31357,
+      "population": 16000000
+    },
+    {
+      "iso3": "DNK",
+      "name_en": "Denmark",
+      "iso2": "DK",
+      "name_zh": "丹麦",
+      "city_en": "Copenhagen",
+      "lat": 55.67594,
+      "lng": 12.56553,
+      "population": 1153615
+    },
+    {
+      "iso3": "DJI",
+      "name_en": "Djibouti",
+      "iso2": "DJ",
+      "name_zh": "吉布提",
+      "city_en": "Djibouti",
+      "lat": 11.58901,
+      "lng": 43.14503,
+      "population": 626512
+    },
+    {
+      "iso3": "DMA",
+      "name_en": "Dominica",
+      "iso2": "DM",
+      "name_zh": "多米尼克",
+      "city_en": "Roseau",
+      "lat": 15.30174,
+      "lng": -61.38808,
+      "population": 16571
+    },
+    {
+      "iso3": "DOM",
+      "name_en": "Dominican Republic",
+      "iso2": "DO",
+      "name_zh": "多米尼加共和国",
+      "city_en": "Santo Domingo",
+      "lat": 18.47186,
+      "lng": -69.89232,
+      "population": 2201941
+    },
+    {
+      "iso3": "ECU",
+      "name_en": "Ecuador",
+      "iso2": "EC",
+      "name_zh": "厄瓜多尔",
+      "city_en": "Quito",
+      "lat": -0.22985,
+      "lng": -78.52495,
+      "population": 2781641
+    },
+    {
+      "iso3": "EGY",
+      "name_en": "Egypt",
+      "iso2": "EG",
+      "name_zh": "埃及",
+      "city_en": "Cairo",
+      "lat": 30.06263,
+      "lng": 31.24967,
+      "population": 9606916
+    },
+    {
+      "iso3": "SLV",
+      "name_en": "El Salvador",
+      "iso2": "SV",
+      "name_zh": "萨尔瓦多",
+      "city_en": "San Salvador",
+      "lat": 13.68935,
+      "lng": -89.18718,
+      "population": 525990
+    },
+    {
+      "iso3": "GNQ",
+      "name_en": "Equatorial Guinea",
+      "iso2": "GQ",
+      "name_zh": "赤道几内亚",
+      "city_en": "Bata",
+      "lat": 1.86391,
+      "lng": 9.76582,
+      "population": 173046
+    },
+    {
+      "iso3": "ERI",
+      "name_en": "Eritrea",
+      "iso2": "ER",
+      "name_zh": "厄立特里亚",
+      "city_en": "Asmara",
+      "lat": 15.33805,
+      "lng": 38.93184,
+      "population": 563930
+    },
+    {
+      "iso3": "EST",
+      "name_en": "Estonia",
+      "iso2": "EE",
+      "name_zh": "爱沙尼亚",
+      "city_en": "Tallinn",
+      "lat": 59.43696,
+      "lng": 24.75353,
+      "population": 394024
+    },
+    {
+      "iso3": "SWZ",
+      "name_en": "Eswatini",
+      "iso2": "SZ",
+      "name_zh": "斯威士兰",
+      "city_en": "Manzini",
+      "lat": -26.49884,
+      "lng": 31.38004,
+      "population": 110537
+    },
+    {
+      "iso3": "ETH",
+      "name_en": "Ethiopia",
+      "iso2": "ET",
+      "name_zh": "埃塞俄比亚",
+      "city_en": "Addis Ababa",
+      "lat": 9.02497,
+      "lng": 38.74689,
+      "population": 3860000
+    },
+    {
+      "iso3": "FLK",
+      "name_en": "Falkland Islands",
+      "iso2": "FK",
+      "name_zh": "福克兰群岛",
+      "city_en": "Stanley",
+      "lat": -51.69382,
+      "lng": -57.85701,
+      "population": 2213
+    },
+    {
+      "iso3": "FRO",
+      "name_en": "Faroe Islands",
+      "iso2": "FO",
+      "name_zh": "法罗群岛",
+      "city_en": "Tórshavn",
+      "lat": 62.00973,
+      "lng": -6.77164,
+      "population": 13200
+    },
+    {
+      "iso3": "FJI",
+      "name_en": "Fiji",
+      "iso2": "FJ",
+      "name_zh": "斐济",
+      "city_en": "Nasinu",
+      "lat": -18.07051,
+      "lng": 178.51313,
+      "population": 92043
+    },
+    {
+      "iso3": "FIN",
+      "name_en": "Finland",
+      "iso2": "FI",
+      "name_zh": "芬兰",
+      "city_en": "Helsinki",
+      "lat": 60.16952,
+      "lng": 24.93545,
+      "population": 658864
+    },
+    {
+      "iso3": "FRA",
+      "name_en": "France",
+      "iso2": "FR",
+      "name_zh": "法国",
+      "city_en": "Paris",
+      "lat": 48.85341,
+      "lng": 2.3488,
+      "population": 2138551
+    },
+    {
+      "iso3": "GUF",
+      "name_en": "French Guiana",
+      "iso2": "GF",
+      "name_zh": "法属圭亚那",
+      "city_en": "Cayenne",
+      "lat": 4.9381,
+      "lng": -52.33455,
+      "population": 61550
+    },
+    {
+      "iso3": "PYF",
+      "name_en": "French Polynesia",
+      "iso2": "PF",
+      "name_zh": "法属波利尼西亚",
+      "city_en": "Faaa",
+      "lat": -17.55933,
+      "lng": -149.60352,
+      "population": 29851
+    },
+    {
+      "iso3": "ATF",
+      "name_en": "French Southern Territories",
+      "iso2": "TF",
+      "name_zh": "法属南部领地",
+      "city_en": "Port-aux-Français",
+      "lat": -49.34916,
+      "lng": 70.21937,
+      "population": 45
+    },
+    {
+      "iso3": "GAB",
+      "name_en": "Gabon",
+      "iso2": "GA",
+      "name_zh": "加蓬",
+      "city_en": "Libreville",
+      "lat": 0.39241,
+      "lng": 9.45356,
+      "population": 846090
+    },
+    {
+      "iso3": "GMB",
+      "name_en": "Gambia",
+      "iso2": "GM",
+      "name_zh": "冈比亚",
+      "city_en": "Serekunda",
+      "lat": 13.43833,
+      "lng": -16.67806,
+      "population": 340000
+    },
+    {
+      "iso3": "GEO",
+      "name_en": "Georgia",
+      "iso2": "GE",
+      "name_zh": "格鲁吉亚",
+      "city_en": "Tbilisi",
+      "lat": 41.69143,
+      "lng": 44.83412,
+      "population": 1331485
+    },
+    {
+      "iso3": "DEU",
+      "name_en": "Germany",
+      "iso2": "DE",
+      "name_zh": "德国",
+      "city_en": "Berlin",
+      "lat": 52.52437,
+      "lng": 13.41053,
+      "population": 3426354
+    },
+    {
+      "iso3": "GHA",
+      "name_en": "Ghana",
+      "iso2": "GH",
+      "name_zh": "加纳",
+      "city_en": "Kumasi",
+      "lat": 6.68848,
+      "lng": -1.62443,
+      "population": 2544530
+    },
+    {
+      "iso3": "GIB",
+      "name_en": "Gibraltar",
+      "iso2": "GI",
+      "name_zh": "直布罗陀",
+      "city_en": "Gibraltar",
+      "lat": 36.14474,
+      "lng": -5.35257,
+      "population": 26544
+    },
+    {
+      "iso3": "GRC",
+      "name_en": "Greece",
+      "iso2": "GR",
+      "name_zh": "希腊",
+      "city_en": "Athens",
+      "lat": 37.98376,
+      "lng": 23.72784,
+      "population": 664046
+    },
+    {
+      "iso3": "GRL",
+      "name_en": "Greenland",
+      "iso2": "GL",
+      "name_zh": "格陵兰",
+      "city_en": "Nuuk",
+      "lat": 64.18347,
+      "lng": -51.72157,
+      "population": 14798
+    },
+    {
+      "iso3": "GRD",
+      "name_en": "Grenada",
+      "iso2": "GD",
+      "name_zh": "格林纳达",
+      "city_en": "Saint George's",
+      "lat": 12.05288,
+      "lng": -61.75226,
+      "population": 7500
+    },
+    {
+      "iso3": "GLP",
+      "name_en": "Guadeloupe",
+      "iso2": "GP",
+      "name_zh": "瓜德罗普",
+      "city_en": "Les Abymes",
+      "lat": 16.273,
+      "lng": -61.50507,
+      "population": 53514
+    },
+    {
+      "iso3": "GUM",
+      "name_en": "Guam",
+      "iso2": "GU",
+      "name_zh": "关岛",
+      "city_en": "Dededo Village",
+      "lat": 13.51777,
+      "lng": 144.8391,
+      "population": 44943
+    },
+    {
+      "iso3": "GTM",
+      "name_en": "Guatemala",
+      "iso2": "GT",
+      "name_zh": "危地马拉",
+      "city_en": "Guatemala City",
+      "lat": 14.64072,
+      "lng": -90.51327,
+      "population": 994938
+    },
+    {
+      "iso3": "GGY",
+      "name_en": "Guernsey",
+      "iso2": "GG",
+      "name_zh": "根西岛",
+      "city_en": "Saint Peter Port",
+      "lat": 49.45981,
+      "lng": -2.53527,
+      "population": 16488
+    },
+    {
+      "iso3": "GIN",
+      "name_en": "Guinea",
+      "iso2": "GN",
+      "name_zh": "几内亚",
+      "city_en": "Conakry",
+      "lat": 9.53795,
+      "lng": -13.67729,
+      "population": 1928389
+    },
+    {
+      "iso3": "GNB",
+      "name_en": "Guinea-Bissau",
+      "iso2": "GW",
+      "name_zh": "几内亚比绍",
+      "city_en": "Bissau",
+      "lat": 11.86357,
+      "lng": -15.59767,
+      "population": 439704
+    },
+    {
+      "iso3": "GUY",
+      "name_en": "Guyana",
+      "iso2": "GY",
+      "name_zh": "圭亚那",
+      "city_en": "Georgetown",
+      "lat": 6.80448,
+      "lng": -58.15527,
+      "population": 235017
+    },
+    {
+      "iso3": "HTI",
+      "name_en": "Haiti",
+      "iso2": "HT",
+      "name_zh": "海地",
+      "city_en": "Port-au-Prince",
+      "lat": 18.54349,
+      "lng": -72.33881,
+      "population": 1234742
+    },
+    {
+      "iso3": "HND",
+      "name_en": "Honduras",
+      "iso2": "HN",
+      "name_zh": "洪都拉斯",
+      "city_en": "Tegucigalpa",
+      "lat": 14.0818,
+      "lng": -87.20681,
+      "population": 850848
+    },
+    {
+      "iso3": "HKG",
+      "name_en": "Hong Kong",
+      "iso2": "HK",
+      "name_zh": "香港",
+      "city_en": "Hong Kong",
+      "lat": 22.27832,
+      "lng": 114.17469,
+      "population": 7396076
+    },
+    {
+      "iso3": "HUN",
+      "name_en": "Hungary",
+      "iso2": "HU",
+      "name_zh": "匈牙利",
+      "city_en": "Budapest",
+      "lat": 47.49835,
+      "lng": 19.04045,
+      "population": 1741041
+    },
+    {
+      "iso3": "ISL",
+      "name_en": "Iceland",
+      "iso2": "IS",
+      "name_zh": "冰岛",
+      "city_en": "Reykjavík",
+      "lat": 64.13548,
+      "lng": -21.89541,
+      "population": 118918
+    },
+    {
+      "iso3": "IND",
+      "name_en": "India",
+      "iso2": "IN",
+      "name_zh": "印度",
+      "city_en": "Mumbai",
+      "lat": 19.07283,
+      "lng": 72.88261,
+      "population": 12691836
+    },
+    {
+      "iso3": "IDN",
+      "name_en": "Indonesia",
+      "iso2": "ID",
+      "name_zh": "印度尼西亚",
+      "city_en": "Jakarta",
+      "lat": -6.21462,
+      "lng": 106.84513,
+      "population": 8540121
+    },
+    {
+      "iso3": "IRN",
+      "name_en": "Iran",
+      "iso2": "IR",
+      "name_zh": "伊朗",
+      "city_en": "Tehran",
+      "lat": 35.69439,
+      "lng": 51.42151,
+      "population": 7153309
+    },
+    {
+      "iso3": "IRQ",
+      "name_en": "Iraq",
+      "iso2": "IQ",
+      "name_zh": "伊拉克",
+      "city_en": "Baghdad",
+      "lat": 33.34058,
+      "lng": 44.40088,
+      "population": 7216000
+    },
+    {
+      "iso3": "IRL",
+      "name_en": "Ireland",
+      "iso2": "IE",
+      "name_zh": "爱尔兰",
+      "city_en": "Dublin",
+      "lat": 53.33306,
+      "lng": -6.24889,
+      "population": 1024027
+    },
+    {
+      "iso3": "IMN",
+      "name_en": "Isle of Man",
+      "iso2": "IM",
+      "name_zh": "马恩岛",
+      "city_en": "Douglas",
+      "lat": 54.15,
+      "lng": -4.48333,
+      "population": 26218
+    },
+    {
+      "iso3": "ISR",
+      "name_en": "Israel",
+      "iso2": "IL",
+      "name_zh": "以色列",
+      "city_en": "Jerusalem",
+      "lat": 31.76904,
+      "lng": 35.21633,
+      "population": 971800
+    },
+    {
+      "iso3": "ITA",
+      "name_en": "Italy",
+      "iso2": "IT",
+      "name_zh": "意大利",
+      "city_en": "Rome",
+      "lat": 41.89193,
+      "lng": 12.51133,
+      "population": 2318895
+    },
+    {
+      "iso3": "CIV",
+      "name_en": "Ivory Coast",
+      "iso2": "CI",
+      "name_zh": "科特迪瓦",
+      "city_en": "Abidjan",
+      "lat": 5.35444,
+      "lng": -4.00167,
+      "population": 6321017
+    },
+    {
+      "iso3": "JAM",
+      "name_en": "Jamaica",
+      "iso2": "JM",
+      "name_zh": "牙买加",
+      "city_en": "Kingston",
+      "lat": 17.99702,
+      "lng": -76.79358,
+      "population": 937700
+    },
+    {
+      "iso3": "JPN",
+      "name_en": "Japan",
+      "iso2": "JP",
+      "name_zh": "日本",
+      "city_en": "Tokyo",
+      "lat": 35.6895,
+      "lng": 139.69171,
+      "population": 9733276
+    },
+    {
+      "iso3": "JEY",
+      "name_en": "Jersey",
+      "iso2": "JE",
+      "name_zh": "泽西岛",
+      "city_en": "Saint Helier",
+      "lat": 49.18804,
+      "lng": -2.10491,
+      "population": 28000
+    },
+    {
+      "iso3": "JOR",
+      "name_en": "Jordan",
+      "iso2": "JO",
+      "name_zh": "约旦",
+      "city_en": "Amman",
+      "lat": 31.95522,
+      "lng": 35.94503,
+      "population": 1275857
+    },
+    {
+      "iso3": "KAZ",
+      "name_en": "Kazakhstan",
+      "iso2": "KZ",
+      "name_zh": "哈萨克斯坦",
+      "city_en": "Almaty",
+      "lat": 43.25249,
+      "lng": 76.9115,
+      "population": 1977011
+    },
+    {
+      "iso3": "KEN",
+      "name_en": "Kenya",
+      "iso2": "KE",
+      "name_zh": "肯尼亚",
+      "city_en": "Nairobi",
+      "lat": -1.28333,
+      "lng": 36.81667,
+      "population": 4397073
+    },
+    {
+      "iso3": "KIR",
+      "name_en": "Kiribati",
+      "iso2": "KI",
+      "name_zh": "基里巴斯",
+      "city_en": "Tarawa",
+      "lat": 1.3278,
+      "lng": 172.97696,
+      "population": 40311
+    },
+    {
+      "iso3": "XKX",
+      "name_en": "Kosovo",
+      "iso2": "XK",
+      "name_zh": "科索沃",
+      "city_en": "Pristina",
+      "lat": 42.67272,
+      "lng": 21.16688,
+      "population": 550000
+    },
+    {
+      "iso3": "KWT",
+      "name_en": "Kuwait",
+      "iso2": "KW",
+      "name_zh": "科威特",
+      "city_en": "Al Aḩmadī",
+      "lat": 29.07694,
+      "lng": 48.08389,
+      "population": 637411
+    },
+    {
+      "iso3": "KGZ",
+      "name_en": "Kyrgyzstan",
+      "iso2": "KG",
+      "name_zh": "吉尔吉斯斯坦",
+      "city_en": "Bishkek",
+      "lat": 42.87,
+      "lng": 74.59,
+      "population": 900000
+    },
+    {
+      "iso3": "LAO",
+      "name_en": "Laos",
+      "iso2": "LA",
+      "name_zh": "老挝",
+      "city_en": "Vientiane",
+      "lat": 17.96667,
+      "lng": 102.6,
+      "population": 840940
+    },
+    {
+      "iso3": "LVA",
+      "name_en": "Latvia",
+      "iso2": "LV",
+      "name_zh": "拉脱维亚",
+      "city_en": "Riga",
+      "lat": 56.946,
+      "lng": 24.10589,
+      "population": 742572
+    },
+    {
+      "iso3": "LBN",
+      "name_en": "Lebanon",
+      "iso2": "LB",
+      "name_zh": "黎巴嫩",
+      "city_en": "Beirut",
+      "lat": 33.89332,
+      "lng": 35.50157,
+      "population": 1916100
+    },
+    {
+      "iso3": "LSO",
+      "name_en": "Lesotho",
+      "iso2": "LS",
+      "name_zh": "莱索托",
+      "city_en": "Maseru",
+      "lat": -29.31667,
+      "lng": 27.48333,
+      "population": 359753
+    },
+    {
+      "iso3": "LBR",
+      "name_en": "Liberia",
+      "iso2": "LR",
+      "name_zh": "利比里亚",
+      "city_en": "Monrovia",
+      "lat": 6.30054,
+      "lng": -10.7969,
+      "population": 1542549
+    },
+    {
+      "iso3": "LBY",
+      "name_en": "Libya",
+      "iso2": "LY",
+      "name_zh": "利比亚",
+      "city_en": "Tripoli",
+      "lat": 32.88743,
+      "lng": 13.18733,
+      "population": 1302947
+    },
+    {
+      "iso3": "LIE",
+      "name_en": "Liechtenstein",
+      "iso2": "LI",
+      "name_zh": "列支敦士登",
+      "city_en": "Vaduz",
+      "lat": 47.14151,
+      "lng": 9.52154,
+      "population": 5197
+    },
+    {
+      "iso3": "LTU",
+      "name_en": "Lithuania",
+      "iso2": "LT",
+      "name_zh": "立陶宛",
+      "city_en": "Vilnius",
+      "lat": 54.68916,
+      "lng": 25.2798,
+      "population": 542366
+    },
+    {
+      "iso3": "LUX",
+      "name_en": "Luxembourg",
+      "iso2": "LU",
+      "name_zh": "卢森堡",
+      "city_en": "Luxembourg",
+      "lat": 49.60982,
+      "lng": 6.13268,
+      "population": 76684
+    },
+    {
+      "iso3": "MAC",
+      "name_en": "Macao",
+      "iso2": "MO",
+      "name_zh": "澳门",
+      "city_en": "Macau",
+      "lat": 22.20056,
+      "lng": 113.54611,
+      "population": 649335
+    },
+    {
+      "iso3": "MDG",
+      "name_en": "Madagascar",
+      "iso2": "MG",
+      "name_zh": "马达加斯加",
+      "city_en": "Antananarivo",
+      "lat": -18.91368,
+      "lng": 47.53613,
+      "population": 1349501
+    },
+    {
+      "iso3": "MWI",
+      "name_en": "Malawi",
+      "iso2": "MW",
+      "name_zh": "马拉维",
+      "city_en": "Lilongwe",
+      "lat": -13.96692,
+      "lng": 33.78725,
+      "population": 1115815
+    },
+    {
+      "iso3": "MYS",
+      "name_en": "Malaysia",
+      "iso2": "MY",
+      "name_zh": "马来西亚",
+      "city_en": "Kuala Lumpur",
+      "lat": 3.1412,
+      "lng": 101.68653,
+      "population": 1453975
+    },
+    {
+      "iso3": "MDV",
+      "name_en": "Maldives",
+      "iso2": "MV",
+      "name_zh": "马尔代夫",
+      "city_en": "Male",
+      "lat": 4.17521,
+      "lng": 73.50916,
+      "population": 103693
+    },
+    {
+      "iso3": "MLI",
+      "name_en": "Mali",
+      "iso2": "ML",
+      "name_zh": "马里",
+      "city_en": "Bamako",
+      "lat": 12.60915,
+      "lng": -7.97522,
+      "population": 4227569
+    },
+    {
+      "iso3": "MLT",
+      "name_en": "Malta",
+      "iso2": "MT",
+      "name_zh": "马耳他",
+      "city_en": "San Pawl il-Baħar",
+      "lat": 35.95064,
+      "lng": 14.41561,
+      "population": 32042
+    },
+    {
+      "iso3": "MHL",
+      "name_en": "Marshall Islands",
+      "iso2": "MH",
+      "name_zh": "马绍尔群岛",
+      "city_en": "Majuro",
+      "lat": 7.08971,
+      "lng": 171.38027,
+      "population": 25400
+    },
+    {
+      "iso3": "MTQ",
+      "name_en": "Martinique",
+      "iso2": "MQ",
+      "name_zh": "马提尼克",
+      "city_en": "Fort-de-France",
+      "lat": 14.60365,
+      "lng": -61.07418,
+      "population": 89995
+    },
+    {
+      "iso3": "MRT",
+      "name_en": "Mauritania",
+      "iso2": "MR",
+      "name_zh": "毛里塔尼亚",
+      "city_en": "Nouakchott",
+      "lat": 18.08581,
+      "lng": -15.9785,
+      "population": 1184530
+    },
+    {
+      "iso3": "MUS",
+      "name_en": "Mauritius",
+      "iso2": "MU",
+      "name_zh": "毛里求斯",
+      "city_en": "Port Louis",
+      "lat": -20.16194,
+      "lng": 57.49889,
+      "population": 155226
+    },
+    {
+      "iso3": "MYT",
+      "name_en": "Mayotte",
+      "iso2": "YT",
+      "name_zh": "马约特",
+      "city_en": "Mamoudzou",
+      "lat": -12.78234,
+      "lng": 45.22878,
+      "population": 54831
+    },
+    {
+      "iso3": "MEX",
+      "name_en": "Mexico",
+      "iso2": "MX",
+      "name_zh": "墨西哥",
+      "city_en": "Mexico City",
+      "lat": 19.42847,
+      "lng": -99.12766,
+      "population": 12294193
+    },
+    {
+      "iso3": "FSM",
+      "name_en": "Micronesia",
+      "iso2": "FM",
+      "name_zh": "密克罗尼西亚",
+      "city_en": "Palikir",
+      "lat": 6.92477,
+      "lng": 158.16109,
+      "population": 6942
+    },
+    {
+      "iso3": "MDA",
+      "name_en": "Moldova",
+      "iso2": "MD",
+      "name_zh": "摩尔多瓦",
+      "city_en": "Chisinau",
+      "lat": 47.00902,
+      "lng": 28.85938,
+      "population": 635994
+    },
+    {
+      "iso3": "MCO",
+      "name_en": "Monaco",
+      "iso2": "MC",
+      "name_zh": "摩纳哥",
+      "city_en": "Monaco",
+      "lat": 43.73718,
+      "lng": 7.42145,
+      "population": 32965
+    },
+    {
+      "iso3": "MNG",
+      "name_en": "Mongolia",
+      "iso2": "MN",
+      "name_zh": "蒙古",
+      "city_en": "Ulan Bator",
+      "lat": 47.90771,
+      "lng": 106.88324,
+      "population": 844818
+    },
+    {
+      "iso3": "MNE",
+      "name_en": "Montenegro",
+      "iso2": "ME",
+      "name_zh": "黑山",
+      "city_en": "Podgorica",
+      "lat": 42.44124,
+      "lng": 19.26309,
+      "population": 236852
+    },
+    {
+      "iso3": "MSR",
+      "name_en": "Montserrat",
+      "iso2": "MS",
+      "name_zh": "蒙特塞拉特",
+      "city_en": "Brades",
+      "lat": 16.79183,
+      "lng": -62.21058,
+      "population": 1000
+    },
+    {
+      "iso3": "MAR",
+      "name_en": "Morocco",
+      "iso2": "MA",
+      "name_zh": "摩洛哥",
+      "city_en": "Casablanca",
+      "lat": 33.58831,
+      "lng": -7.61138,
+      "population": 3665954
+    },
+    {
+      "iso3": "MOZ",
+      "name_en": "Mozambique",
+      "iso2": "MZ",
+      "name_zh": "莫桑比克",
+      "city_en": "Maputo",
+      "lat": -25.96553,
+      "lng": 32.58322,
+      "population": 1254837
+    },
+    {
+      "iso3": "MMR",
+      "name_en": "Myanmar",
+      "iso2": "MM",
+      "name_zh": "缅甸",
+      "city_en": "Yangon",
+      "lat": 16.80528,
+      "lng": 96.15611,
+      "population": 4477638
+    },
+    {
+      "iso3": "NAM",
+      "name_en": "Namibia",
+      "iso2": "NA",
+      "name_zh": "纳米比亚",
+      "city_en": "Windhoek",
+      "lat": -22.55941,
+      "lng": 17.08323,
+      "population": 386219
+    },
+    {
+      "iso3": "NRU",
+      "name_en": "Nauru",
+      "iso2": "NR",
+      "name_zh": "瑙鲁",
+      "city_en": "Yaren",
+      "lat": -0.55085,
+      "lng": 166.9252,
+      "population": 1100
+    },
+    {
+      "iso3": "NPL",
+      "name_en": "Nepal",
+      "iso2": "NP",
+      "name_zh": "尼泊尔",
+      "city_en": "Kathmandu",
+      "lat": 27.70169,
+      "lng": 85.3206,
+      "population": 1442271
+    },
+    {
+      "iso3": "NCL",
+      "name_en": "New Caledonia",
+      "iso2": "NC",
+      "name_zh": "新喀里多尼亚",
+      "city_en": "Nouméa",
+      "lat": -22.27407,
+      "lng": 166.44884,
+      "population": 93060
+    },
+    {
+      "iso3": "NZL",
+      "name_en": "New Zealand",
+      "iso2": "NZ",
+      "name_zh": "新西兰",
+      "city_en": "Auckland",
+      "lat": -36.84853,
+      "lng": 174.76349,
+      "population": 1547200
+    },
+    {
+      "iso3": "NIC",
+      "name_en": "Nicaragua",
+      "iso2": "NI",
+      "name_zh": "尼加拉瓜",
+      "city_en": "Managua",
+      "lat": 12.13282,
+      "lng": -86.2504,
+      "population": 973087
+    },
+    {
+      "iso3": "NER",
+      "name_en": "Niger",
+      "iso2": "NE",
+      "name_zh": "尼日尔",
+      "city_en": "Niamey",
+      "lat": 13.51366,
+      "lng": 2.1098,
+      "population": 1323691
+    },
+    {
+      "iso3": "NGA",
+      "name_en": "Nigeria",
+      "iso2": "NG",
+      "name_zh": "尼日利亚",
+      "city_en": "Lagos",
+      "lat": 6.45407,
+      "lng": 3.39467,
+      "population": 15388000
+    },
+    {
+      "iso3": "NIU",
+      "name_en": "Niue",
+      "iso2": "NU",
+      "name_zh": "纽埃",
+      "city_en": "Alofi",
+      "lat": -19.05294,
+      "lng": -169.91957,
+      "population": 624
+    },
+    {
+      "iso3": "NFK",
+      "name_en": "Norfolk Island",
+      "iso2": "NF",
+      "name_zh": "诺福克岛",
+      "city_en": "Kingston",
+      "lat": -29.05459,
+      "lng": 167.96628,
+      "population": 880
+    },
+    {
+      "iso3": "PRK",
+      "name_en": "North Korea",
+      "iso2": "KP",
+      "name_zh": "朝鲜",
+      "city_en": "Pyongyang",
+      "lat": 39.03385,
+      "lng": 125.75432,
+      "population": 3222000
+    },
+    {
+      "iso3": "MKD",
+      "name_en": "North Macedonia",
+      "iso2": "MK",
+      "name_zh": "北马其顿",
+      "city_en": "Skopje",
+      "lat": 41.99646,
+      "lng": 21.43141,
+      "population": 474889
+    },
+    {
+      "iso3": "MNP",
+      "name_en": "Northern Mariana Islands",
+      "iso2": "MP",
+      "name_zh": "北马里亚纳群岛",
+      "city_en": "Saipan",
+      "lat": 15.21233,
+      "lng": 145.7545,
+      "population": 48220
+    },
+    {
+      "iso3": "NOR",
+      "name_en": "Norway",
+      "iso2": "NO",
+      "name_zh": "挪威",
+      "city_en": "Oslo",
+      "lat": 59.91273,
+      "lng": 10.74609,
+      "population": 1082575
+    },
+    {
+      "iso3": "OMN",
+      "name_en": "Oman",
+      "iso2": "OM",
+      "name_zh": "阿曼",
+      "city_en": "Muscat",
+      "lat": 23.58413,
+      "lng": 58.40778,
+      "population": 797000
+    },
+    {
+      "iso3": "PAK",
+      "name_en": "Pakistan",
+      "iso2": "PK",
+      "name_zh": "巴基斯坦",
+      "city_en": "Lahore",
+      "lat": 31.558,
+      "lng": 74.35071,
+      "population": 13004135
+    },
+    {
+      "iso3": "PLW",
+      "name_en": "Palau",
+      "iso2": "PW",
+      "name_zh": "帕劳",
+      "city_en": "Ngerulmud",
+      "lat": 7.50077,
+      "lng": 134.6238,
+      "population": 0
+    },
+    {
+      "iso3": "PSE",
+      "name_en": "Palestinian Territory",
+      "iso2": "PS",
+      "name_zh": "巴勒斯坦领土",
+      "city_en": "East Jerusalem",
+      "lat": 31.78336,
+      "lng": 35.23388,
+      "population": 428304
+    },
+    {
+      "iso3": "PAN",
+      "name_en": "Panama",
+      "iso2": "PA",
+      "name_zh": "巴拿马",
+      "city_en": "Panama City",
+      "lat": 8.9936,
+      "lng": -79.51973,
+      "population": 408168
+    },
+    {
+      "iso3": "PNG",
+      "name_en": "Papua New Guinea",
+      "iso2": "PG",
+      "name_zh": "巴布亚新几内亚",
+      "city_en": "Port Moresby",
+      "lat": -9.47723,
+      "lng": 147.15089,
+      "population": 283733
+    },
+    {
+      "iso3": "PRY",
+      "name_en": "Paraguay",
+      "iso2": "PY",
+      "name_zh": "巴拉圭",
+      "city_en": "Asunción",
+      "lat": -25.28646,
+      "lng": -57.647,
+      "population": 1482200
+    },
+    {
+      "iso3": "PER",
+      "name_en": "Peru",
+      "iso2": "PE",
+      "name_zh": "秘鲁",
+      "city_en": "Lima",
+      "lat": -12.04318,
+      "lng": -77.02824,
+      "population": 7737002
+    },
+    {
+      "iso3": "PHL",
+      "name_en": "Philippines",
+      "iso2": "PH",
+      "name_zh": "菲律宾",
+      "city_en": "Quezon City",
+      "lat": 14.6488,
+      "lng": 121.0509,
+      "population": 3084270
+    },
+    {
+      "iso3": "PCN",
+      "name_en": "Pitcairn",
+      "iso2": "PN",
+      "name_zh": "皮特凯恩群岛",
+      "city_en": "Adamstown",
+      "lat": -25.06597,
+      "lng": -130.10147,
+      "population": 46
+    },
+    {
+      "iso3": "POL",
+      "name_en": "Poland",
+      "iso2": "PL",
+      "name_zh": "波兰",
+      "city_en": "Warsaw",
+      "lat": 52.22977,
+      "lng": 21.01178,
+      "population": 1702139
+    },
+    {
+      "iso3": "PRT",
+      "name_en": "Portugal",
+      "iso2": "PT",
+      "name_zh": "葡萄牙",
+      "city_en": "Lisbon",
+      "lat": 38.72509,
+      "lng": -9.1498,
+      "population": 517802
+    },
+    {
+      "iso3": "PRI",
+      "name_en": "Puerto Rico",
+      "iso2": "PR",
+      "name_zh": "波多黎各",
+      "city_en": "San Juan",
+      "lat": 18.46633,
+      "lng": -66.10572,
+      "population": 418140
+    },
+    {
+      "iso3": "QAT",
+      "name_en": "Qatar",
+      "iso2": "QA",
+      "name_zh": "卡塔尔",
+      "city_en": "Doha",
+      "lat": 25.28545,
+      "lng": 51.53096,
+      "population": 344939
+    },
+    {
+      "iso3": "COG",
+      "name_en": "Republic of the Congo",
+      "iso2": "CG",
+      "name_zh": "刚果（布）",
+      "city_en": "Brazzaville",
+      "lat": -4.26613,
+      "lng": 15.28318,
+      "population": 1982000
+    },
+    {
+      "iso3": "REU",
+      "name_en": "Reunion",
+      "iso2": "RE",
+      "name_zh": "留尼汪",
+      "city_en": "Saint-Denis",
+      "lat": -20.88231,
+      "lng": 55.4504,
+      "population": 154765
+    },
+    {
+      "iso3": "ROU",
+      "name_en": "Romania",
+      "iso2": "RO",
+      "name_zh": "罗马尼亚",
+      "city_en": "Bucharest",
+      "lat": 44.43225,
+      "lng": 26.10626,
+      "population": 1877155
+    },
+    {
+      "iso3": "RUS",
+      "name_en": "Russia",
+      "iso2": "RU",
+      "name_zh": "俄罗斯",
+      "city_en": "Moscow",
+      "lat": 55.75204,
+      "lng": 37.61781,
+      "population": 10381222
+    },
+    {
+      "iso3": "RWA",
+      "name_en": "Rwanda",
+      "iso2": "RW",
+      "name_zh": "卢旺达",
+      "city_en": "Kigali",
+      "lat": -1.94995,
+      "lng": 30.05885,
+      "population": 1132686
+    },
+    {
+      "iso3": "BLM",
+      "name_en": "Saint Barthelemy",
+      "iso2": "BL",
+      "name_zh": "圣巴泰勒米",
+      "city_en": "Gustavia",
+      "lat": 17.895,
+      "lng": -62.851,
+      "population": 5988
+    },
+    {
+      "iso3": "SHN",
+      "name_en": "Saint Helena",
+      "iso2": "SH",
+      "name_zh": "圣赫勒拿",
+      "city_en": "Jamestown",
+      "lat": -15.92488,
+      "lng": -5.71816,
+      "population": 637
+    },
+    {
+      "iso3": "KNA",
+      "name_en": "Saint Kitts and Nevis",
+      "iso2": "KN",
+      "name_zh": "圣基茨和尼维斯",
+      "city_en": "Basseterre",
+      "lat": 17.2955,
+      "lng": -62.72499,
+      "population": 12920
+    },
+    {
+      "iso3": "LCA",
+      "name_en": "Saint Lucia",
+      "iso2": "LC",
+      "name_zh": "圣卢西亚",
+      "city_en": "Gros Islet",
+      "lat": 14.06667,
+      "lng": -60.95,
+      "population": 25210
+    },
+    {
+      "iso3": "MAF",
+      "name_en": "Saint Martin",
+      "iso2": "MF",
+      "name_zh": "法属圣马丁",
+      "city_en": "Marigot",
+      "lat": 18.06819,
+      "lng": -63.08302,
+      "population": 5700
+    },
+    {
+      "iso3": "SPM",
+      "name_en": "Saint Pierre and Miquelon",
+      "iso2": "PM",
+      "name_zh": "圣皮埃尔和密克隆群岛",
+      "city_en": "Saint-Pierre",
+      "lat": 46.77914,
+      "lng": -56.1773,
+      "population": 6200
+    },
+    {
+      "iso3": "VCT",
+      "name_en": "Saint Vincent and the Grenadines",
+      "iso2": "VC",
+      "name_zh": "圣文森特和格林纳丁斯",
+      "city_en": "Kingstown",
+      "lat": 13.15527,
+      "lng": -61.22742,
+      "population": 24518
+    },
+    {
+      "iso3": "WSM",
+      "name_en": "Samoa",
+      "iso2": "WS",
+      "name_zh": "萨摩亚",
+      "city_en": "Apia",
+      "lat": -13.83333,
+      "lng": -171.76666,
+      "population": 40407
+    },
+    {
+      "iso3": "SMR",
+      "name_en": "San Marino",
+      "iso2": "SM",
+      "name_zh": "圣马力诺",
+      "city_en": "San Marino",
+      "lat": 43.93667,
+      "lng": 12.44639,
+      "population": 4500
+    },
+    {
+      "iso3": "STP",
+      "name_en": "Sao Tome and Principe",
+      "iso2": "ST",
+      "name_zh": "圣多美和普林西比",
+      "city_en": "São Tomé",
+      "lat": 0.33756,
+      "lng": 6.7299,
+      "population": 53300
+    },
+    {
+      "iso3": "SAU",
+      "name_en": "Saudi Arabia",
+      "iso2": "SA",
+      "name_zh": "沙特阿拉伯",
+      "city_en": "Jeddah",
+      "lat": 21.49012,
+      "lng": 39.18624,
+      "population": 4697000
+    },
+    {
+      "iso3": "SEN",
+      "name_en": "Senegal",
+      "iso2": "SN",
+      "name_zh": "塞内加尔",
+      "city_en": "Dakar",
+      "lat": 14.6937,
+      "lng": -17.44406,
+      "population": 2646503
+    },
+    {
+      "iso3": "SRB",
+      "name_en": "Serbia",
+      "iso2": "RS",
+      "name_zh": "塞尔维亚",
+      "city_en": "Belgrade",
+      "lat": 44.80401,
+      "lng": 20.46513,
+      "population": 1273651
+    },
+    {
+      "iso3": "SYC",
+      "name_en": "Seychelles",
+      "iso2": "SC",
+      "name_zh": "塞舌尔",
+      "city_en": "Victoria",
+      "lat": -4.62001,
+      "lng": 55.45501,
+      "population": 22881
+    },
+    {
+      "iso3": "SLE",
+      "name_en": "Sierra Leone",
+      "iso2": "SL",
+      "name_zh": "塞拉利昂",
+      "city_en": "Freetown",
+      "lat": 8.48714,
+      "lng": -13.2356,
+      "population": 802639
+    },
+    {
+      "iso3": "SGP",
+      "name_en": "Singapore",
+      "iso2": "SG",
+      "name_zh": "新加坡",
+      "city_en": "Singapore",
+      "lat": 1.28967,
+      "lng": 103.85007,
+      "population": 5638700
+    },
+    {
+      "iso3": "SXM",
+      "name_en": "Sint Maarten",
+      "iso2": "SX",
+      "name_zh": "荷属圣马丁",
+      "city_en": "Philipsburg",
+      "lat": 18.026,
+      "lng": -63.04582,
+      "population": 1400
+    },
+    {
+      "iso3": "SVK",
+      "name_en": "Slovakia",
+      "iso2": "SK",
+      "name_zh": "斯洛伐克",
+      "city_en": "Bratislava",
+      "lat": 48.14816,
+      "lng": 17.10674,
+      "population": 423737
+    },
+    {
+      "iso3": "SVN",
+      "name_en": "Slovenia",
+      "iso2": "SI",
+      "name_zh": "斯洛文尼亚",
+      "city_en": "Ljubljana",
+      "lat": 46.05108,
+      "lng": 14.50513,
+      "population": 272220
+    },
+    {
+      "iso3": "SLB",
+      "name_en": "Solomon Islands",
+      "iso2": "SB",
+      "name_zh": "所罗门群岛",
+      "city_en": "Honiara",
+      "lat": -9.43333,
+      "lng": 159.95,
+      "population": 56298
+    },
+    {
+      "iso3": "SOM",
+      "name_en": "Somalia",
+      "iso2": "SO",
+      "name_zh": "索马里",
+      "city_en": "Mogadishu",
+      "lat": 2.03711,
+      "lng": 45.34375,
+      "population": 2587183
+    },
+    {
+      "iso3": "ZAF",
+      "name_en": "South Africa",
+      "iso2": "ZA",
+      "name_zh": "南非",
+      "city_en": "Johannesburg",
+      "lat": -26.20227,
+      "lng": 28.04363,
+      "population": 9418183
+    },
+    {
+      "iso3": "SGS",
+      "name_en": "South Georgia and the South Sandwich Islands",
+      "iso2": "GS",
+      "name_zh": "南乔治亚和南桑威奇群岛",
+      "city_en": "Grytviken",
+      "lat": -54.28111,
+      "lng": -36.5092,
+      "population": 2
+    },
+    {
+      "iso3": "KOR",
+      "name_en": "South Korea",
+      "iso2": "KR",
+      "name_zh": "韩国",
+      "city_en": "Seoul",
+      "lat": 37.566,
+      "lng": 126.9784,
+      "population": 10349312
+    },
+    {
+      "iso3": "SSD",
+      "name_en": "South Sudan",
+      "iso2": "SS",
+      "name_zh": "南苏丹",
+      "city_en": "Juba",
+      "lat": 4.85165,
+      "lng": 31.58247,
+      "population": 450000
+    },
+    {
+      "iso3": "ESP",
+      "name_en": "Spain",
+      "iso2": "ES",
+      "name_zh": "西班牙",
+      "city_en": "Madrid",
+      "lat": 40.4165,
+      "lng": -3.70256,
+      "population": 3255944
+    },
+    {
+      "iso3": "LKA",
+      "name_en": "Sri Lanka",
+      "iso2": "LK",
+      "name_zh": "斯里兰卡",
+      "city_en": "Colombo",
+      "lat": 6.93548,
+      "lng": 79.84868,
+      "population": 648034
+    },
+    {
+      "iso3": "SDN",
+      "name_en": "Sudan",
+      "iso2": "SD",
+      "name_zh": "苏丹",
+      "city_en": "Khartoum",
+      "lat": 15.55177,
+      "lng": 32.53241,
+      "population": 1974647
+    },
+    {
+      "iso3": "SUR",
+      "name_en": "Suriname",
+      "iso2": "SR",
+      "name_zh": "苏里南",
+      "city_en": "Paramaribo",
+      "lat": 5.86638,
+      "lng": -55.16682,
+      "population": 223757
+    },
+    {
+      "iso3": "SJM",
+      "name_en": "Svalbard and Jan Mayen",
+      "iso2": "SJ",
+      "name_zh": "斯瓦尔巴和扬马延",
+      "city_en": "Longyearbyen",
+      "lat": 78.22334,
+      "lng": 15.64689,
+      "population": 2368
+    },
+    {
+      "iso3": "SWE",
+      "name_en": "Sweden",
+      "iso2": "SE",
+      "name_zh": "瑞典",
+      "city_en": "Stockholm",
+      "lat": 59.32938,
+      "lng": 18.06871,
+      "population": 1515017
+    },
+    {
+      "iso3": "CHE",
+      "name_en": "Switzerland",
+      "iso2": "CH",
+      "name_zh": "瑞士",
+      "city_en": "Zürich",
+      "lat": 47.36667,
+      "lng": 8.55,
+      "population": 415367
+    },
+    {
+      "iso3": "SYR",
+      "name_en": "Syria",
+      "iso2": "SY",
+      "name_zh": "叙利亚",
+      "city_en": "Aleppo",
+      "lat": 36.20124,
+      "lng": 37.16117,
+      "population": 2098210
+    },
+    {
+      "iso3": "TWN",
+      "name_en": "Taiwan",
+      "iso2": "TW",
+      "name_zh": "台湾",
+      "city_en": "Taipei",
+      "lat": 25.05306,
+      "lng": 121.52639,
+      "population": 7871900
+    },
+    {
+      "iso3": "TJK",
+      "name_en": "Tajikistan",
+      "iso2": "TJ",
+      "name_zh": "塔吉克斯坦",
+      "city_en": "Dushanbe",
+      "lat": 38.53575,
+      "lng": 68.77905,
+      "population": 679400
+    },
+    {
+      "iso3": "TZA",
+      "name_en": "Tanzania",
+      "iso2": "TZ",
+      "name_zh": "坦桑尼亚",
+      "city_en": "Dar es Salaam",
+      "lat": -6.82349,
+      "lng": 39.26951,
+      "population": 5383728
+    },
+    {
+      "iso3": "THA",
+      "name_en": "Thailand",
+      "iso2": "TH",
+      "name_zh": "泰国",
+      "city_en": "Bangkok",
+      "lat": 13.75398,
+      "lng": 100.50144,
+      "population": 5104476
+    },
+    {
+      "iso3": "NLD",
+      "name_en": "The Netherlands",
+      "iso2": "NL",
+      "name_zh": "荷兰",
+      "city_en": "Rotterdam",
+      "lat": 51.9225,
+      "lng": 4.47917,
+      "population": 868135
+    },
+    {
+      "iso3": "TLS",
+      "name_en": "Timor Leste",
+      "iso2": "TL",
+      "name_zh": "东帝汶",
+      "city_en": "Dili",
+      "lat": -8.55861,
+      "lng": 125.57361,
+      "population": 150000
+    },
+    {
+      "iso3": "TGO",
+      "name_en": "Togo",
+      "iso2": "TG",
+      "name_zh": "多哥",
+      "city_en": "Lomé",
+      "lat": 6.12874,
+      "lng": 1.22154,
+      "population": 2188376
+    },
+    {
+      "iso3": "TON",
+      "name_en": "Tonga",
+      "iso2": "TO",
+      "name_zh": "汤加",
+      "city_en": "Nuku‘alofa",
+      "lat": -21.13683,
+      "lng": -175.20114,
+      "population": 22400
+    },
+    {
+      "iso3": "TTO",
+      "name_en": "Trinidad and Tobago",
+      "iso2": "TT",
+      "name_zh": "特立尼达和多巴哥",
+      "city_en": "Chaguanas",
+      "lat": 10.51667,
+      "lng": -61.41667,
+      "population": 67433
+    },
+    {
+      "iso3": "TUN",
+      "name_en": "Tunisia",
+      "iso2": "TN",
+      "name_zh": "突尼斯",
+      "city_en": "Tunis",
+      "lat": 36.81897,
+      "lng": 10.16579,
+      "population": 693210
+    },
+    {
+      "iso3": "TUR",
+      "name_en": "Turkey",
+      "iso2": "TR",
+      "name_zh": "土耳其",
+      "city_en": "Istanbul",
+      "lat": 41.01384,
+      "lng": 28.94966,
+      "population": 15701602
+    },
+    {
+      "iso3": "TKM",
+      "name_en": "Turkmenistan",
+      "iso2": "TM",
+      "name_zh": "土库曼斯坦",
+      "city_en": "Ashgabat",
+      "lat": 37.95,
+      "lng": 58.38333,
+      "population": 1030063
+    },
+    {
+      "iso3": "TCA",
+      "name_en": "Turks and Caicos Islands",
+      "iso2": "TC",
+      "name_zh": "特克斯和凯科斯群岛",
+      "city_en": "Providenciales",
+      "lat": 21.78254,
+      "lng": -72.25206,
+      "population": 23769
+    },
+    {
+      "iso3": "TUV",
+      "name_en": "Tuvalu",
+      "iso2": "TV",
+      "name_zh": "图瓦卢",
+      "city_en": "Funafuti",
+      "lat": -8.52425,
+      "lng": 179.19417,
+      "population": 6320
+    },
+    {
+      "iso3": "VIR",
+      "name_en": "U.S. Virgin Islands",
+      "iso2": "VI",
+      "name_zh": "美属维尔京群岛",
+      "city_en": "Saint Croix",
+      "lat": 17.72751,
+      "lng": -64.74698,
+      "population": 50601
+    },
+    {
+      "iso3": "UGA",
+      "name_en": "Uganda",
+      "iso2": "UG",
+      "name_zh": "乌干达",
+      "city_en": "Kampala",
+      "lat": 0.31628,
+      "lng": 32.58219,
+      "population": 1680600
+    },
+    {
+      "iso3": "UKR",
+      "name_en": "Ukraine",
+      "iso2": "UA",
+      "name_zh": "乌克兰",
+      "city_en": "Kyiv",
+      "lat": 50.45466,
+      "lng": 30.5238,
+      "population": 2952301
+    },
+    {
+      "iso3": "ARE",
+      "name_en": "United Arab Emirates",
+      "iso2": "AE",
+      "name_zh": "阿拉伯联合酋长国",
+      "city_en": "Dubai",
+      "lat": 25.07725,
+      "lng": 55.30927,
+      "population": 3790000
+    },
+    {
+      "iso3": "GBR",
+      "name_en": "United Kingdom",
+      "iso2": "GB",
+      "name_zh": "英国",
+      "city_en": "London",
+      "lat": 51.50853,
+      "lng": -0.12574,
+      "population": 8961989
+    },
+    {
+      "iso3": "USA",
+      "name_en": "United States",
+      "iso2": "US",
+      "name_zh": "美国",
+      "city_en": "New York City",
+      "lat": 40.71427,
+      "lng": -74.00597,
+      "population": 8804190
+    },
+    {
+      "iso3": "URY",
+      "name_en": "Uruguay",
+      "iso2": "UY",
+      "name_zh": "乌拉圭",
+      "city_en": "Montevideo",
+      "lat": -34.90328,
+      "lng": -56.18816,
+      "population": 1270737
+    },
+    {
+      "iso3": "UZB",
+      "name_en": "Uzbekistan",
+      "iso2": "UZ",
+      "name_zh": "乌兹别克斯坦",
+      "city_en": "Tashkent",
+      "lat": 41.26465,
+      "lng": 69.21627,
+      "population": 1978028
+    },
+    {
+      "iso3": "VUT",
+      "name_en": "Vanuatu",
+      "iso2": "VU",
+      "name_zh": "瓦努阿图",
+      "city_en": "Port-Vila",
+      "lat": -17.73648,
+      "lng": 168.31366,
+      "population": 35901
+    },
+    {
+      "iso3": "VAT",
+      "name_en": "Vatican",
+      "iso2": "VA",
+      "name_zh": "梵蒂冈",
+      "city_en": "Vatican City",
+      "lat": 41.90268,
+      "lng": 12.45414,
+      "population": 829
+    },
+    {
+      "iso3": "VEN",
+      "name_en": "Venezuela",
+      "iso2": "VE",
+      "name_zh": "委内瑞拉",
+      "city_en": "Caracas",
+      "lat": 10.48801,
+      "lng": -66.87919,
+      "population": 3000000
+    },
+    {
+      "iso3": "VNM",
+      "name_en": "Vietnam",
+      "iso2": "VN",
+      "name_zh": "越南",
+      "city_en": "Ho Chi Minh City",
+      "lat": 10.82302,
+      "lng": 106.62965,
+      "population": 14002598
+    },
+    {
+      "iso3": "WLF",
+      "name_en": "Wallis and Futuna",
+      "iso2": "WF",
+      "name_zh": "瓦利斯和富图纳",
+      "city_en": "Mata-Utu",
+      "lat": -13.28163,
+      "lng": -176.17453,
+      "population": 1200
+    },
+    {
+      "iso3": "ESH",
+      "name_en": "Western Sahara",
+      "iso2": "EH",
+      "name_zh": "西撒哈拉",
+      "city_en": "Laayoune",
+      "lat": 27.1418,
+      "lng": -13.18797,
+      "population": 196331
+    },
+    {
+      "iso3": "YEM",
+      "name_en": "Yemen",
+      "iso2": "YE",
+      "name_zh": "也门",
+      "city_en": "Sanaa",
+      "lat": 15.35452,
+      "lng": 44.20646,
+      "population": 1937451
+    },
+    {
+      "iso3": "ZMB",
+      "name_en": "Zambia",
+      "iso2": "ZM",
+      "name_zh": "赞比亚",
+      "city_en": "Lusaka",
+      "lat": -15.40669,
+      "lng": 28.28713,
+      "population": 2212301
+    },
+    {
+      "iso3": "ZWE",
+      "name_en": "Zimbabwe",
+      "iso2": "ZW",
+      "name_zh": "津巴布韦",
+      "city_en": "Harare",
+      "lat": -17.82772,
+      "lng": 31.05337,
+      "population": 1542813
+    }
+  ]
+}

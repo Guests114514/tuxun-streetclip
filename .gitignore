@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.env
+
+# Model weights: download separately, do not commit (CC BY-NC 4.0)
+models/
+
+# Local-only captures and logs
+samples/
+logs/
+.cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
